@@ -59,12 +59,11 @@
             font-size: 22px;
             font-weight: 900;
             text-align: center;
-            margin: 0 0 10px;
+            margin: 0 auto 10px;
             color: var(--text-main);
             position: relative;
-            display: inline-block;
-            left: 50%;
-            transform: translateX(-50%);
+            display: block;
+            width: fit-content;
             letter-spacing: 1px;
         }
         .section-title::after {
@@ -292,7 +291,9 @@
 
     <div class="container">
         
-        <a href="index.html" class="back-btn"><i class="fas fa-chevron-left"></i> 運営メンバー紹介へ戻る</a>
+        <div>
+            <a href="index.html" class="back-btn"><i class="fas fa-chevron-left"></i> 運営メンバー紹介へ戻る</a>
+        </div>
 
         <h1 class="section-title">所有ボードゲーム一覧</h1>
         <p class="section-desc">
